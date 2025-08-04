@@ -1,0 +1,36 @@
+arting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 19:50 +0530
+Nmap scan report for reliance.reliance (192.168.29.1)
+Host is up (0.0092s latency).
+Not shown: 991 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+80/tcp   open   http
+443/tcp  open   https
+1900/tcp open   upnp
+2869/tcp closed icslap
+7443/tcp open   oracleas-https
+8002/tcp closed teradataordbms
+8080/tcp open   http-proxy
+8200/tcp closed trivnet1
+8443/tcp open   https-alt
+MAC Address: A0:4C:0C:CC:21:C1 (Shenzhen Skyworth Digital  Technology)
+
+Nmap scan report for 192.168.29.157
+Host is up.
+All 1000 scanned ports on 192.168.29.157 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: C8:15:4E:25:8D:02 (Intel Corporate)
+
+Nmap scan report for 192.168.29.20
+Host is up (0.0015s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+902/tcp  open  iss-realsecure
+912/tcp  open  apex-mesh
+3306/tcp open  mysql
+5432/tcp open  postgresql
+7070/tcp open  realserver
+
+Nmap done: 256 IP addresses (3 hosts up) scanned in 123.85 seconds
